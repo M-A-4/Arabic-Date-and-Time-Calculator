@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://datetimecalcar.netlify.app/</loc>
+    <loc>http://datetimecalcar.netlify.app/</loc>
     <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.00</priority>
@@ -59,7 +59,7 @@
   
    <url>
     <loc>https://datetimecalcar.netlify.app/questions-and-answers</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
