@@ -26,7 +26,7 @@ const accounts = [
     [
         'عبر خمسات',
         'morhaf_ali',
-        'https://khamsat.com/user/morhaf_ali'
+        'https://khamsat.com/user/morhaf_ali/services'
     ]
 ]
 </script>
